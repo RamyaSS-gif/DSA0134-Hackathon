@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Student Management System</h1>
+      <p>Frontend + backend website for course and student administration</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid-row">
+      <div class="card" id="students-card">
+        <h2>Students</h2>
+        <div class="toolbar">
+          <button id="refresh-students">Refresh</button>
+        </div>
+        <div class="list" id="student-list"></div>
+        <details open>
+          <summary>Add Student</summary>
+          <form id="student-form">
+            <div class="field-group">
+              <label for="student-id">ID</label>
+              <input id="student-id" type="number" required min="1" />
+            </div>
+            <div class="field-group">
+              <label for="student-name">Name</label>
+              <input id="student-name" type="text" required />
+            </div>
+            <div class="field-group">
+              <label for="student-age">Age</label>
+              <input id="student-age" type="number" min="16" value="18" />
+            </div>
+            <div class="field-group">
+              <label for="student-email">Email</label>
+              <input id="student-email" type="email" required />
+            </div>
+            <div class="field-group">
+              <label for="student-dept">Department</label>
+              <input id="student-dept" type="text" required />
+            </div>
+            <div class="field-group">
+              <label for="student-year">Year</label>
+              <input id="student-year" type="number" min="1" value="1" />
+            </div>
+            <div class="field-group">
+              <label for="student-type">Type</label>
+              <select id="student-type">
+                <option value="Undergraduate">Undergraduate</option>
+                <option value="Postgraduate">Postgraduate</option>
+              </select>
+            </div>
+            <div class="field-group" id="undergrad-fields">
+              <label for="student-major">Major</label>
+              <input id="student-major" type="text" />
+            </div>
+            <div class="field-group" id="undergrad-scholarship">
+              <label>Scholarship</label>
+              <select id="student-scholarship">
+                <option value="true">Yes</option>
+                <option value="false" selected>No</option>
+              </select>
+            </div>
+            <div class="field-group hidden" id="postgrad-fields">
+              <label for="student-topic">Research Topic</label>
+              <input id="student-topic" type="text" />
+            </div>
+            <div class="field-group hidden" id="postgrad-supervisor">
+              <label for="student-supervisor">Supervisor</label>
+              <input id="student-supervisor" type="text" />
+            </div>
+            <div class="field-group hidden" id="postgrad-funded">
+              <label>Funded</label>
+              <select id="student-funded">
+                <option value="true">Yes</option>
+                <option value="false" selected>No</option>
+              </select>
+            </div>
+            <button type="submit" class="wide">Add Student</button>
+          </form>
+        </details>
+      </div>
+
+      <div class="card" id="courses-card">
+        <h2>Courses</h2>
+        <div class="toolbar">
+          <button id="refresh-courses">Refresh</button>
+        </div>
+        <div class="list" id="course-list"></div>
+        <details open>
+          <summary>Add Course</summary>
+          <form id="course-form">
+            <div class="field-group">
+              <label for="course-code">Code</label>
+              <input id="course-code" type="text" required />
+            </div>
+            <div class="field-group">
+              <label for="course-name">Name</label>
+              <input id="course-name" type="text" required />
+            </div>
+            <div class="field-group">
+              <label for="course-credits">Credits</label>
+              <input id="course-credits" type="number" min="1" required value="3" />
+            </div>
+            <button type="submit" class="wide">Add Course</button>
+          </form>
+        </details>
+      </div>
+    </section>
+
+    <section class="grid-row">
+      <div class="card" id="enrollment-card">
+        <h2>Enrollment & Grades</h2>
+        <form id="enroll-form">
+          <div class="field-group">
+            <label for="enroll-id">Student ID</label>
+            <input id="enroll-id" type="number" min="1" required />
+          </div>
+          <div class="field-group">
+            <label for="enroll-course">Course Code</label>
+            <input id="enroll-course" type="text" required />
+          </div>
+          <button type="submit">Enroll Student</button>
+        </form>
+
+        <form id="grade-form">
+          <div class="field-group">
+            <label for="grade-id">Student ID</label>
+            <input id="grade-id" type="number" min="1" required />
+          </div>
+          <div class="field-group">
+            <label for="grade-course">Course Code</label>
+            <input id="grade-course" type="text" required />
+          </div>
+          <div class="field-group">
+            <label for="grade-points">Grade Points</label>
+            <input id="grade-points" type="number" step="0.1" min="0" max="4" required />
+          </div>
+          <button type="submit">Update Grade</button>
+        </form>
+      </div>
+
+      <div class="card" id="stats-card">
+        <h2>Statistics & Ranking</h2>
+        <div class="stats" id="stats-panel"></div>
+        <div class="rankings" id="ranking-panel"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Run the backend with <code>npm install</code> and <code>npm start</code>. Visit <strong>http://localhost:3000</strong>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

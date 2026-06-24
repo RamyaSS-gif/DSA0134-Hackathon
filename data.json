@@ -1,0 +1,183 @@
+{
+  "courses": [
+    {
+      "code": "CS101",
+      "name": "Intro to Programming",
+      "credits": 3,
+      "gradePoints": 0,
+      "letterGrade": "F"
+    },
+    {
+      "code": "CS201",
+      "name": "Data Structures",
+      "credits": 3,
+      "gradePoints": 0,
+      "letterGrade": "F"
+    },
+    {
+      "code": "MA101",
+      "name": "Calculus I",
+      "credits": 4,
+      "gradePoints": 0,
+      "letterGrade": "F"
+    },
+    {
+      "code": "CS301",
+      "name": "Algorithms",
+      "credits": 3,
+      "gradePoints": 0,
+      "letterGrade": "F"
+    },
+    {
+      "code": "CS501",
+      "name": "Machine Learning",
+      "credits": 3,
+      "gradePoints": 0,
+      "letterGrade": "F"
+    },
+    {
+      "code": "CS601",
+      "name": "Deep Learning Research",
+      "credits": 3,
+      "gradePoints": 0,
+      "letterGrade": "F"
+    }
+  ],
+  "students": [
+    {
+      "id": 1001,
+      "name": "Alice Johnson",
+      "age": 20,
+      "email": "alice@uni.edu",
+      "department": "Computer Science",
+      "year": 2,
+      "type": "Undergraduate",
+      "major": "Software Engineering",
+      "scholarship": true,
+      "courses": [
+        {
+          "code": "CS101",
+          "name": "Intro to Programming",
+          "credits": 3,
+          "gradePoints": 3.7,
+          "letterGrade": "A"
+        },
+        {
+          "code": "CS201",
+          "name": "Data Structures",
+          "credits": 3,
+          "gradePoints": 3.3,
+          "letterGrade": "A-"
+        },
+        {
+          "code": "MA101",
+          "name": "Calculus I",
+          "credits": 4,
+          "gradePoints": 3,
+          "letterGrade": "B+"
+        }
+      ],
+      "cgpa": 3.3
+    },
+    {
+      "id": 1002,
+      "name": "Bob Smith",
+      "age": 21,
+      "email": "bob@uni.edu",
+      "department": "Electrical Engineering",
+      "year": 3,
+      "type": "Undergraduate",
+      "major": "Embedded Systems",
+      "scholarship": false,
+      "courses": [
+        {
+          "code": "CS101",
+          "name": "Intro to Programming",
+          "credits": 3,
+          "gradePoints": 2.7,
+          "letterGrade": "B"
+        },
+        {
+          "code": "MA101",
+          "name": "Calculus I",
+          "credits": 4,
+          "gradePoints": 2.3,
+          "letterGrade": "B-"
+        }
+      ],
+      "cgpa": 2.47
+    },
+    {
+      "id": 2001,
+      "name": "Carol Davis",
+      "age": 25,
+      "email": "carol@uni.edu",
+      "department": "Computer Science",
+      "year": 1,
+      "type": "Postgraduate",
+      "researchTopic": "Neural Networks for NLP",
+      "supervisor": "Dr. Alan Turing",
+      "funded": true,
+      "courses": [
+        {
+          "code": "CS501",
+          "name": "Machine Learning",
+          "credits": 3,
+          "gradePoints": 4,
+          "letterGrade": "A"
+        },
+        {
+          "code": "CS601",
+          "name": "Deep Learning Research",
+          "credits": 3,
+          "gradePoints": 3.7,
+          "letterGrade": "A"
+        }
+      ],
+      "cgpa": 3.85
+    },
+    {
+      "id": 2002,
+      "name": "David Lee",
+      "age": 27,
+      "email": "david@uni.edu",
+      "department": "Mathematics",
+      "year": 2,
+      "type": "Postgraduate",
+      "researchTopic": "Topology and Graph Theory",
+      "supervisor": "Dr. Emmy Noether",
+      "funded": false,
+      "courses": [
+        {
+          "code": "CS301",
+          "name": "Algorithms",
+          "credits": 3,
+          "gradePoints": 3.3,
+          "letterGrade": "A-"
+        }
+      ],
+      "cgpa": 3.3
+    },
+    {
+      "id": 123,
+      "name": "john",
+      "age": 18,
+      "email": "dkadkjd@gmail.com",
+      "department": "it",
+      "year": 1,
+      "type": "Undergraduate",
+      "courses": [
+        {
+          "code": "CS301",
+          "name": "Algorithms",
+          "credits": 3,
+          "gradePoints": 2,
+          "letterGrade": "C+"
+        }
+      ],
+      "major": "qkdnkq",
+      "scholarship": false,
+      "cgpa": 2
+    }
+  ]
+}

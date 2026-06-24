@@ -1,0 +1,15 @@
+{
+  "name": "student-management-web",
+  "version": "1.0.0",
+  "description": "Student Management System website with frontend and backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
